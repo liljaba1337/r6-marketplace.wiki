@@ -11,7 +11,7 @@ Welcome to the r6-marketplace wiki!
 ## Links
 
 - [GitHub](https://github.com/liljaba1337/r6-marketplace)
-- [NuGet](#)
+- [NuGet](https://www.nuget.org/packages/r6-marketplace)
 - [Releases](https://github.com/liljaba1337/r6-marketplace/releases)
 - [Changelog](#)
 
