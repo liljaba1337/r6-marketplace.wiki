@@ -8,7 +8,7 @@
 | offset        | `int` | false    | 0 | The number of orders to skip before returning results.  |
 | local        | `Data.Local` | false    | `Data.Local.en` | The language to return metadata in.  |
 
-> [ℹ️] You can't have more than 10 active orders at a time, so I don't understand the point of the first argument in the API. But since it's there, I thought it might be useful to include it in my package.
+> ℹ️ You can't have more than 10 active orders at a time, so I don't understand the point of the first argument in the API. But since it's there, I thought it might be useful to include it in my package.
 
 #### Returns
 An `IReadOnlyList` of [Order](Order#order) instances or `null`/empty list if nothing was found/you don't have access to the marketplace.
