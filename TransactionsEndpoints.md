@@ -11,7 +11,7 @@
 > [ℹ️] You can't have more than 10 active orders at a time, so I don't understand the point of the first argument in the API. But since it's there, I thought it might be useful to include it in my package.
 
 #### Returns
-An `IReadOnlyList` of [Order](types/Order.md#order) instances or `null`/empty list if nothing was found/you don't have access to the marketplace.
+An `IReadOnlyList` of [Order](Order#order) instances or `null`/empty list if nothing was found/you don't have access to the marketplace.
 
 ```c#
 IReadOnlyList<Order>? orders = await client.TransactionsEndpoints.GetActiveOrders();
@@ -30,7 +30,7 @@ IReadOnlyList<Order>? orders = await client.TransactionsEndpoints.GetActiveOrder
 | local        | `Data.Local` | false    | `Data.Local.en` | The language to return metadata in.  |
 
 #### Returns
-An `IReadOnlyList` of [HistoryOrder](types/Order.md#historyorder--order) instances or `null`/empty list if nothing was found/you don't have access to the marketplace.
+An `IReadOnlyList` of [HistoryOrder](Order#historyorder--order) instances or `null`/empty list if nothing was found/you don't have access to the marketplace.
 
 ```c#
 IReadOnlyList<HistoryOrder>? orders = await client.TransactionsEndpoints.GetOrdersHistory();
@@ -49,7 +49,7 @@ IReadOnlyList<HistoryOrder>? orders = await client.TransactionsEndpoints.GetOrde
 | local        | `Data.Local` | false    | `Data.Local.en` | The language to return metadata in.  |
 
 #### Returns
-An [Order](types/Order.md#order) instance.
+An [Order](Order#order) instance.
 
 ```c#
 Order order = await client.TransactionsEndpoints.CreateSellOrder("dcde67d3-2bdd-4598-61ac-a0c7d849f2b6", 4141);
@@ -68,7 +68,7 @@ Order order = await client.TransactionsEndpoints.CreateSellOrder("dcde67d3-2bdd-
 | local        | `Data.Local` | false    | `Data.Local.en` | The language to return metadata in.  |
 
 #### Returns
-An [Order](types/Order.md#order) instance.
+An [Order](Order#order) instance.
 
 ```c#
 Order order = await client.TransactionsEndpoints.CreateBuyOrder("dcde67d3-2bdd-4598-61ac-a0c7d849f2b6", 4141);

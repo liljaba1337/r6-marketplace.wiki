@@ -15,7 +15,7 @@
 | local        | `Data.Local` | false    | `Data.Local.en` | The language to return metadata in.  |
 
 #### Returns
-An `IReadOnlyList` of [PurchasableItem](types/Item.md#purchasableitem--item) instances or an empty list if nothing was found.
+An `IReadOnlyList` of [PurchasableItem](Item#purchasableitem--item) instances or an empty list if nothing was found.
 
 ```c#
 List<Enum> filters = new List<Enum>()

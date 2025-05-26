@@ -6,7 +6,7 @@
 | --------------- | --- | ------------- |
 | ID  | `string` |  |
 | Name | `string` |  |
-| AssetUrl | [ImageUri](ImageUri.md#imageuri) | The URI to the picture of the item. |
+| AssetUrl | [ImageUri](ImageUri#imageuri) | The URI to the picture of the item. |
 | Type | `string` |  |
 | Tags | `List<string>` | Weapon name is usually at index 0, release year/season at index 3, and rarity at index 5. I'm not sure about the consistency of this yet, so they are not supported natively. |
 | LastSoldAtPrice | `int` | `0` if there aren't any sales. |

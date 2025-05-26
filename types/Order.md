@@ -11,7 +11,7 @@
 | CreatedAt | `DateTime` |  |
 | ExpiresAt | `DateTime` |  |
 | LastModifiedAt | `DateTime` |  |
-| Item | [Item](../types/Item.md#item) |  |
+| Item | [Item](Item#item) |  |
 | Price | `int` |  |
 | Fee | `int` | For purchase orders this is always `0`. |
 | NetAmount | `int` | The amount you will receive after selling this item. For purchase orders this is always `0`. |

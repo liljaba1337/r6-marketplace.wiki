@@ -60,39 +60,39 @@ namespace Example
 ## Methods
 
 ### Important
-- [Constructor](Important.md#Constructor)
-- [Authenticate](Important.md#Authenticate)
-- [TokenRefresher](Important.md#setuptokenrefreshing)
+- [Constructor](Important#Constructor)
+- [Authenticate](Important#Authenticate)
+- [TokenRefresher](Important#setuptokenrefreshing)
 
 ### Endpoints
 
 #### ItemInfoEndpoints
-- [GetItem](ItemInfoEndpoints.md#GetItem)
-- [GetItemPriceHistory](ItemInfoEndpoints.md#GetItemPriceHistory)
+- [GetItem](ItemInfoEndpoints#GetItem)
+- [GetItemPriceHistory](ItemInfoEndpoints#GetItemPriceHistory)
 
 #### TransactionsEndpoints
-- [GetActiveOrders](TransactionsEndpoints.md#GetActiveOrders)
-- [GetOrdersHistory](TransactionsEndpoints.md#GetOrdersHistory)
-- [CreateSellOrder](TransactionsEndpoints.md#CreateSellOrder)
-- [CreateBuyOrder](TransactionsEndpoints.md#CreateBuyOrder)
+- [GetActiveOrders](TransactionsEndpoints#GetActiveOrders)
+- [GetOrdersHistory](TransactionsEndpoints#GetOrdersHistory)
+- [CreateSellOrder](TransactionsEndpoints#CreateSellOrder)
+- [CreateBuyOrder](TransactionsEndpoints#CreateBuyOrder)
 
 #### AccountEndpoints
-- [GetBalance](AccountEndpoints.md#GetBalance)
-- [GetInventory](AccountEndpoints.md#GetInventory)
-- [GetInventoryValue](AccountEndpoints.md#GetInventoryValue)
+- [GetBalance](AccountEndpoints#GetBalance)
+- [GetInventory](AccountEndpoints#GetInventory)
+- [GetInventoryValue](AccountEndpoints#GetInventoryValue)
 
 #### SearchEndpoints
-- [SearchItem](SearchEndpoints.md#searchitem)
-- [GetSearchTags](SearchEndpoints.md#GetSearchTags)
+- [SearchItem](SearchEndpoints#searchitem)
+- [GetSearchTags](SearchEndpoints#GetSearchTags)
 
 ## Events
 
 #### AccountEvents
-- [SetupInventoryPolling](events/AccountEvents.md#SetupInventoryPolling)
-- [OnInventoryItemAdded](events/AccountEvents.md#OnInventoryItemAdded)
-- [OnInventoryItemRemoved](events/AccountEvents.md#OnInventoryItemRemoved)
+- [SetupInventoryPolling](events/AccountEvents#SetupInventoryPolling)
+- [OnInventoryItemAdded](events/AccountEvents#OnInventoryItemAdded)
+- [OnInventoryItemRemoved](events/AccountEvents#OnInventoryItemRemoved)
 #### TokenRefresher
-- [OnTokenRefreshed](events/TokenRefresher.md#ontokenrefreshed)
+- [OnTokenRefreshed](events/TokenRefresher#ontokenrefreshed)
 
 ---
 

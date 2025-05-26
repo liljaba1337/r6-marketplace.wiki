@@ -23,7 +23,7 @@ int balance = await client.AccountEndpoints.GetBalance();
 | local        | `Data.Local` | false    | `Data.Local.en` | The language to return metadata in.  |
 
 #### Returns
-An `IReadOnlyList` of [SellableItem](types/Item.md#sellableitem--item) instances or an empty list if nothing was found/you don't have access to the marketplace.
+An `IReadOnlyList` of [SellableItem](Item#sellableitem--item) instances or an empty list if nothing was found/you don't have access to the marketplace.
 
 ```c#
 List<Enum> filters = new List<Enum>()
@@ -39,7 +39,7 @@ IReadOnlyList<SellableItem> items = await client.AccountEndpoints.GetInventory("
 ### GetInventoryValue
 
 #### Returns
-An [InventoryValue](types/InventoryValue.md#inventoryvalue) instance.
+An [InventoryValue](InventoryValue#inventoryvalue) instance.
 
 ```c#
 InventoryValue val = await client.AccountEndpoints.GetInventoryValue();
