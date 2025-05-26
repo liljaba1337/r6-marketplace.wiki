@@ -4,8 +4,8 @@ Welcome to the r6-marketplace wiki!
 - [Links](#Links)
 - [Installation](#Installation)
 - [Example](#Example)
-- [Credit](#Events)
 - [Methods](#Methods)
+- [Events](#Events)
 - [Q&A](#qa)
 
 ## Links
