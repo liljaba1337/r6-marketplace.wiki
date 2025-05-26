@@ -88,11 +88,11 @@ namespace Example
 ## Events
 
 #### AccountEvents
-- [SetupInventoryPolling](events/AccountEvents#SetupInventoryPolling)
-- [OnInventoryItemAdded](events/AccountEvents#OnInventoryItemAdded)
-- [OnInventoryItemRemoved](events/AccountEvents#OnInventoryItemRemoved)
+- [SetupInventoryPolling](AccountEvents#SetupInventoryPolling)
+- [OnInventoryItemAdded](AccountEvents#OnInventoryItemAdded)
+- [OnInventoryItemRemoved](AccountEvents#OnInventoryItemRemoved)
 #### TokenRefresher
-- [OnTokenRefreshed](events/TokenRefresher#ontokenrefreshed)
+- [OnTokenRefreshed](TokenRefresher#ontokenrefreshed)
 
 ---
 
