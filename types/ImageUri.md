@@ -1,6 +1,6 @@
 # ImageUri
 
-> ⚠️ Imlicitly converts to `string`.
+> ⚠️ Implicitly converts to `string`.
 
 ## Methods
 
