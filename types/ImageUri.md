@@ -21,7 +21,7 @@ Download the image and save it to the specified path.
 
 ### Equals
 
-Like `ImageUri`.
+Like `Uri`.
 
 ---
 
